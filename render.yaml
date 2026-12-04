@@ -3,6 +3,6 @@ services:
     name: wt-lab11-11nextjs-rabtsevich
     runtime: node
     plan: free
-    buildCommand: npm ci --include=dev && npm run build
+    buildCommand: npm install --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /api/products
